@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/els-qant-banner.jpg" width="100%" alt="GNT-0000/ELS — ELS Qan[T] Canonical Anime Banner" />
+  <img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-qant-banner.jpg?v=61a0709" width="100%" alt="GNT-0000/ELS — ELS Qan[T] Canonical Anime Banner" />
   <br />
-  <img src="./assets/els-qant-hud.svg" width="100%" alt="ELS Qan[T] Quantum Link HUD — ShadowAzrael" />
+  <img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-qant-hud.svg?v=61a0709" width="100%" alt="ELS Qan[T] Quantum Link HUD — ShadowAzrael" />
 </div>
 
 <div align="center">
@@ -14,7 +14,7 @@
 </div>
 
 <br />
-<img src="./assets/els-divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-divider.svg?v=61a0709" width="100%" alt="" />
 
 ## 🌌 机体配置与量子档案 · Veda Link & Unit Spec
 
@@ -32,11 +32,11 @@
 ### 💠 量子控制链路示意图 · Quantum Agent Pipeline
 
 <div align="center">
-  <img src="./assets/els-architecture.svg" width="100%" alt="ELS-Q Quantum Agent 工程执行与风控闭环架构图" />
+  <img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-architecture.svg?v=61a0709" width="100%" alt="ELS-Q Quantum Agent 工程执行与风控闭环架构图" />
 </div>
 
 <br />
-<img src="./assets/els-divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-divider.svg?v=61a0709" width="100%" alt="" />
 
 ## 💠 开源出击记录 · Open Source Sorties
 
@@ -46,7 +46,7 @@
 | [`tommy0103/obelisk`](https://github.com/tommy0103/obelisk) | [#368](https://github.com/tommy0103/obelisk/pull/368) | ![Merged](https://img.shields.io/badge/MERGED-14B8A6?style=flat-square&logo=git&logoColor=white) | `docs(skill)`: skip known-empty memory recall in the first pass.<br/>优化 Agent Skill 记忆召回策略，避免对已知空记忆执行首轮无效查询。 |
 
 <br />
-<img src="./assets/els-divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-divider.svg?v=61a0709" width="100%" alt="" />
 
 ## ⚙️ 量子武装与技术栈 · GN Armaments & Tech Arsenal
 
@@ -71,7 +71,7 @@
 </div>
 
 <br />
-<img src="./assets/els-divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-divider.svg?v=61a0709" width="100%" alt="" />
 
 ## 📈 量子活跃度遥测 · GN Particle Telemetry
 
@@ -81,5 +81,5 @@
 
 <br />
 <div align="center">
-  <img src="./assets/els-footer.svg" width="100%" alt="ELS Qan[T] Quantum Link Footer" />
+  <img src="https://raw.githubusercontent.com/ShadowAzrael/ShadowAzrael/main/assets/els-footer.svg?v=61a0709" width="100%" alt="ELS Qan[T] Quantum Link Footer" />
 </div>
