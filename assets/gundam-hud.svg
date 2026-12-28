@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="100%" role="img" aria-label="ShadowAzrael Mobile Suit OS HUD">
+  <defs>
+    <linearGradient id="hud-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a14" />
+      <stop offset="55%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="35%" stop-color="#f59e0b" />
+      <stop offset="70%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="scan-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="tech-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55" />
+    </pattern>
+    <filter id="cyan-glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif; }
+    .blink { animation: blink 1.6s steps(2, start) infinite; }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    .scan { animation: scanMove 6s linear infinite; }
+    .spin-cw { transform-origin: 782px 95px; animation: spinCW 22s linear infinite; }
+    .spin-ccw { transform-origin: 782px 95px; animation: spinCCW 14s linear infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    @keyframes scanMove { 0% { transform: translateX(-180px); } 100% { transform: translateX(960px); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  </style>
+
+  <!-- Chamfered Mecha Frame -->
+  <polygon points="18,4 882,4 896,18 896,172 882,186 18,186 4,172 4,18" fill="url(#hud-bg)" stroke="#1e3a5f" stroke-width="1.5" />
+  <polygon points="18,4 882,4 896,18 896,172 882,186 18,186 4,172 4,18" fill="url(#tech-grid)" />
+
+  <!-- Scanning Beam -->
+  <rect class="scan" x="0" y="6" width="140" height="178" fill="url(#scan-grad)" />
+
+  <!-- RX-78 / Unicorn Inspired Corner Brackets -->
+  <path d="M 14 28 L 14 14 L 46 14" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+  <path d="M 886 28 L 886 14 L 854 14" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+  <path d="M 14 162 L 14 176 L 46 176" fill="none" stroke="#ef4444" stroke-width="2.5" />
+  <path d="M 886 162 L 886 176 L 854 176" fill="none" stroke="#f59e0b" stroke-width="2.5" />
+
+  <!-- Top Telemetry Bar -->
+  <circle cx="34" cy="34" r="4" fill="#10b981" class="blink" />
+  <text x="46" y="38" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.4">MOBILE SUIT OS v2.6 // UNIT: RX-AZRAEL-01 // LINK: ONLINE</text>
+
+  <!-- Tricolor Mecha Accent Line -->
+  <rect x="30" y="48" width="640" height="2.5" fill="url(#accent-bar)" />
+
+  <!-- Main Callsign -->
+  <text x="30" y="96" class="mono" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="3" filter="url(#cyan-glow)">SHADOWAZRAEL</text>
+  <rect x="358" y="72" width="198" height="24" rx="3" fill="#0c2542" stroke="#38bdf8" stroke-width="1" />
+  <text x="370" y="88" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1">AI AGENT DEVELOPER</text>
+
+  <!-- G.U.N.D.A.M. Acronym Subtitle -->
+  <text x="30" y="122" class="mono" font-size="12.5" fill="#f59e0b" font-weight="700">G.U.N.D.A.M.</text>
+  <text x="128" y="122" class="mono" font-size="12" fill="#cbd5e1">Graph-orchestrated Unified Neural Decision &amp; Agentic Module</text>
+
+  <!-- Bilingual Mission Line -->
+  <text x="30" y="144" class="sans" font-size="12.5" fill="#94a3b8">AI Agent 工程开发与研究 · LangGraph 状态编排 · MCP / Responses API 工具协议 · RAG 评测与沙箱护栏</text>
+
+  <!-- Bottom Telemetry Pills -->
+  <g class="mono" font-size="10.5">
+    <rect x="30" y="156" width="132" height="19" rx="2" fill="#111c33" stroke="#1e3a5f" />
+    <text x="40" y="169" fill="#38bdf8">CORE: LANGGRAPH</text>
+
+    <rect x="172" y="156" width="136" height="19" rx="2" fill="#111c33" stroke="#1e3a5f" />
+    <text x="182" y="169" fill="#f59e0b">BUS: MCP / DIFY</text>
+
+    <rect x="318" y="156" width="144" height="19" rx="2" fill="#111c33" stroke="#1e3a5f" />
+    <text x="328" y="169" fill="#34d399">MEM: RAG + NEO4J</text>
+
+    <rect x="472" y="156" width="166" height="19" rx="2" fill="#1c1220" stroke="#7f1d1d" />
+    <text x="482" y="169" fill="#f87171">SORTIE: PR #4435 / #368</text>
+  </g>
+
+  <!-- Right Side Gundam Targeting Reticle & V-Fin Crest -->
+  <g>
+    <circle cx="782" cy="95" r="58" fill="none" stroke="#1e3a5f" stroke-width="1.2" stroke-dasharray="6 4" class="spin-cw" />
+    <circle cx="782" cy="95" r="44" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="24 12 6 12" class="spin-ccw" opacity="0.85" />
+    <circle cx="782" cy="95" r="28" fill="#091529" stroke="#f59e0b" stroke-width="1.2" opacity="0.9" />
+    <!-- Minimal Geometric Gundam V-Fin Emblem -->
+    <polygon points="782,84 756,74 764,86 782,94 800,86 808,74" fill="#f59e0b" class="pulse" />
+    <polygon points="782,78 776,88 782,94 788,88" fill="#ef4444" />
+    <!-- Glowing Twin Eyes -->
+    <polygon points="768,99 778,101 776,105 766,102" fill="#34d399" filter="url(#cyan-glow)" />
+    <polygon points="796,99 786,101 788,105 798,102" fill="#34d399" filter="url(#cyan-glow)" />
+    <!-- Crosshair ticks -->
+    <line x1="782" y1="26" x2="782" y2="38" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="782" y1="152" x2="782" y2="164" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="713" y1="95" x2="725" y2="95" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="839" y1="95" x2="851" y2="95" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="748" y="170" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1.5">SYNC 99.8%</text>
+  </g>
+</svg>

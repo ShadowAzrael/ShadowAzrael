@@ -1,75 +1,98 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=ShadowAzrael&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Agent%20Engineering%20%C2%B7%20Tool%20Calling%20%C2%B7%20MCP%20%C2%B7%20RAG&descAlignY=62&descSize=17" width="100%" alt="ShadowAzrael Header Banner" />
+  <img src="./assets/mecha-banner.jpg" width="100%" alt="RX-AZRAEL-01 Anime Mecha Hangar Banner" />
+  <br />
+  <img src="./assets/gundam-hud.svg" width="100%" alt="Mobile Suit OS HUD — ShadowAzrael" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+Agent+Engineering+%7C+LangGraph+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Guardrails;Building+Controllable+LLM+Workflows+%26+Tool-Use+Systems;AI+Agent+%E5%BC%80%E5%8F%91%E4%B8%8E%E7%A0%94%E7%A9%B6+%C2%B7+%E4%B8%93%E6%B3%A8%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E3%80%81%E7%8A%B6%E6%80%81%E7%BC%96%E6%8E%92%E4%B8%8E%E6%A3%80%E7%B4%A2%E8%AF%84%E6%B5%8B" alt="Typing Subtitle" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Focus-AI_Agent_Engineering-0EA5E9?style=for-the-badge" alt="Focus: AI Agent Engineering" />
-  <img src="https://img.shields.io/badge/Open_Source-Dify_%26_Obelisk_PRs_Merged-10B981?style=for-the-badge" alt="Open Source: Dify and Obelisk" />
+  <img src="https://img.shields.io/badge/UNIT-RX--AZRAEL--01-38BDF8?style=for-the-badge&labelColor=0B1326" alt="Unit RX-AZRAEL-01" />
+  <img src="https://img.shields.io/badge/CLASS-AI_AGENT_ENGINEER-F59E0B?style=for-the-badge&labelColor=0B1326" alt="AI Agent Engineer" />
+  <img src="https://img.shields.io/badge/SORTIE-2_OSS_PRs_MERGED-10B981?style=for-the-badge&labelColor=0B1326" alt="2 Open Source PRs Merged" />
   <a href="https://github.com/ShadowAzrael">
-    <img src="https://img.shields.io/badge/GitHub-ShadowAzrael-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub ShadowAzrael" />
+    <img src="https://img.shields.io/badge/PILOT-SHADOWAZRAEL-EF4444?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1326" alt="GitHub ShadowAzrael" />
   </a>
 </div>
 
----
+<br />
+<img src="./assets/mecha-divider.svg" width="100%" alt="" />
 
-## 🧭 About & Focus / 方向与研究
+## 🛰️ Pilot Profile & Unit Spec / 驾驶员档案与机体配置
 
-Focused on **AI Agent engineering** — building controllable LLM workflows, standardized tool-calling interfaces, hybrid retrieval evaluation, and auditable execution pipelines.
+```yaml
+mobile_suit:
+  unit: "RX-AZRAEL-01"
+  pilot: "ShadowAzrael"
+  os: "G.U.N.D.A.M. (Graph-orchestrated Unified Neural Decision & Agentic Module)"
+  mission: "AI Agent Engineering · Tool Calling · MCP · RAG Eval"
+  subsystems:
+    - "Stateful Workflows : LangGraph 状态机编排、检查点持久化、人工审批中断 (HITL) 与断点恢复"
+    - "Tool & Protocols   : OpenAI Responses API 工具集成、Dify 插件扩展与 FastMCP 服务端实现"
+    - "RAG & Memory       : 向量检索 + Neo4j 知识图谱融合、RAG 评测基准与会话记忆召回优化"
+    - "Guardrails & Box   : 提示注入过滤、确定性风控校验、链路审计与 Wasmtime 隔离沙箱"
+  status: "OPERATIONAL // 持续研究与开源贡献中"
+```
 
-专注 **AI Agent 工程开发与研究**，围绕可控工作流编排、标准化工具协议、检索增强评测与可审计执行链路进行持续实践与开源贡献。
+<details>
+  <summary><b>📡 展开查看机体控制链路示意图 / Expand Agent Architecture Schematic</b></summary>
+  <br />
 
-| 领域 / Area | 实践内容 / Current Focus |
-| :--- | :--- |
-| **Stateful Agent Workflows**<br/>状态机编排与人工介入 | LangGraph stateful graphs, database checkpointing, `interrupt` / Human-in-the-Loop approval, and restart recovery.<br/>基于 LangGraph 的状态编排、数据库检查点持久化、人工审批中断与故障恢复。 |
-| **Protocols & Tool Calling**<br/>协议接入与工具调用 | OpenAI Responses API tool integration, Dify plugin development, and FastMCP stdio server implementation.<br/>OpenAI Responses API 工具集成、Dify 官方插件开发与 FastMCP 服务端实现。 |
-| **RAG & Memory**<br/>检索增强与记忆机制 | Hybrid vector + Neo4j knowledge graph retrieval, RAG evaluation scripts, and agent session memory optimization.<br/>向量检索与 Neo4j 知识图谱融合、RAG 评测基准及 Agent 会话记忆召回优化。 |
-| **Guardrails & Sandboxing**<br/>安全护栏与隔离执行 | Prompt injection filtering, deterministic rule validation, audit tracing, and Wasmtime sandboxed execution.<br/>提示注入过滤、确定性风控规则校验、链路审计与 Wasmtime 沙箱隔离执行。 |
+```mermaid
+flowchart LR
+    A["🛡️ Sensor Guardrails<br/>输入规范化与注入拦截"] --> B["🧠 LangGraph Core<br/>状态机编排与意图路由"]
+    B --> C{"⚡ Risk / HITL<br/>风控与人工审批中断"}
+    C -->|Tool & Knowledge| D["🔧 MCP / Dify / RAG<br/>工具协议与图谱向量检索"]
+    C -->|Checkpoint Resume| E["📦 Deterministic Exec<br/>状态恢复与 Wasmtime 沙箱"]
+    D --> E
+    E --> F["📊 Audit Telemetry<br/>全链路追踪与评测闭环"]
+```
 
----
+</details>
 
-## 🤝 Open Source Contributions / 开源贡献
+<br />
+<img src="./assets/mecha-divider.svg" width="100%" alt="" />
 
-| 仓库 / Repository | PR | 状态 / Status | 内容 / Summary |
+## 🎯 Open Source Sorties / 开源出击记录
+
+| 目标仓库 / Target | 任务编号 / PR | 状态 / Status | 战果摘要 / Debrief |
 | :--- | :---: | :---: | :--- |
-| [`langgenius/dify-official-plugins`](https://github.com/langgenius/dify-official-plugins) | [#4435](https://github.com/langgenius/dify-official-plugins/pull/4435) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=git&logoColor=white) | `feat(openai_api_compatible)`: configure web search sources for the Responses API.<br/>为 `openai_api_compatible` 插件新增 OpenAI Responses API 的 Web Search 来源配置支持。 |
-| [`tommy0103/obelisk`](https://github.com/tommy0103/obelisk) | [#368](https://github.com/tommy0103/obelisk/pull/368) | ![Merged](https://img.shields.io/badge/Merged-8957E5?style=flat-square&logo=git&logoColor=white) | `docs(skill)`: skip known-empty memory recall in the first pass.<br/>优化 Agent Skill 记忆召回策略，避免对已知空记忆执行首轮无效查询。 |
+| [`langgenius/dify-official-plugins`](https://github.com/langgenius/dify-official-plugins) | [#4435](https://github.com/langgenius/dify-official-plugins/pull/4435) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) | `feat(openai_api_compatible)`: configure web search sources for the Responses API.<br/>为 `openai_api_compatible` 插件新增 OpenAI Responses API 的 Web Search 来源配置支持。 |
+| [`tommy0103/obelisk`](https://github.com/tommy0103/obelisk) | [#368](https://github.com/tommy0103/obelisk/pull/368) | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=git&logoColor=white) | `docs(skill)`: skip known-empty memory recall in the first pass.<br/>优化 Agent Skill 记忆召回策略，避免对已知空记忆执行首轮无效查询。 |
 
----
+<br />
+<img src="./assets/mecha-divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Stack / 技术栈矩阵
+## ⚙️ Armaments & Tech Arsenal / 武装模块与技术栈
 
-### AI Agent & LLM Ecosystem
+### Core Agent Systems / 核心 Agent 武装
 
 <div align="left">
-  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/MCP_%26_FastMCP-1E293B?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="MCP" />
-  <img src="https://img.shields.io/badge/Dify_Plugins-1D4ED8?style=for-the-badge&logo=probot&logoColor=white" alt="Dify Plugins" />
-  <img src="https://img.shields.io/badge/OpenAI_Responses_API-111827?style=for-the-badge&logo=openapiinitiative&logoColor=38BDF8" alt="OpenAI Responses API" />
-  <img src="https://img.shields.io/badge/Ollama-0F172A?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/RAG_%26_Eval-0369A1?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG and Eval" />
-  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Wasmtime-654FF0?style=for-the-badge&logo=webassembly&logoColor=white" alt="Wasmtime" />
+  <img src="https://img.shields.io/badge/LangGraph-0B1326?style=for-the-badge&logo=langchain&logoColor=38BDF8" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/LangChain-11262D?style=for-the-badge&logo=langchain&logoColor=34D399" alt="LangChain" />
+  <img src="https://img.shields.io/badge/MCP_%26_FastMCP-13203B?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="MCP and FastMCP" />
+  <img src="https://img.shields.io/badge/Dify_Plugins-1E3A8A?style=for-the-badge&logo=probot&logoColor=F59E0B" alt="Dify Plugins" />
+  <img src="https://img.shields.io/badge/OpenAI_Responses_API-0F172A?style=for-the-badge&logo=openapiinitiative&logoColor=38BDF8" alt="OpenAI Responses API" />
+  <img src="https://img.shields.io/badge/Ollama-0B1326?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/RAG_%26_Eval-0C4A6E?style=for-the-badge&logo=databricks&logoColor=F59E0B" alt="RAG and Eval" />
+  <img src="https://img.shields.io/badge/Neo4j-006B94?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/Wasmtime-4C1D95?style=for-the-badge&logo=webassembly&logoColor=white" alt="Wasmtime" />
 </div>
 
-### Languages, Backend & Tooling
+### Frame Languages & Tooling / 机架语言与基建
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=py,java,cs,js,fastapi,spring,mysql,docker,git,linux,vscode&perline=11" alt="Languages and Tooling" />
 </div>
 
----
+<br />
+<img src="./assets/mecha-divider.svg" width="100%" alt="" />
 
-## 📈 Contribution Activity / 活跃度图表
+## 📈 Telemetry & Activity / 机体活跃度遥测
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowAzrael&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=e2e8f0&area=true&hide_border=true" width="100%" alt="ShadowAzrael Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowAzrael&bg_color=060a14&color=38bdf8&line=f59e0b&point=ef4444&area=true&area_color=38bdf8&hide_border=true" width="100%" alt="ShadowAzrael Mecha Telemetry Activity Graph" />
 </div>
 
+<br />
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/gundam-footer.svg" width="100%" alt="Launch Deck Footer" />
 </div>
