@@ -1,38 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" width="100%" role="img" aria-label="GNT-0000/ELS Quantum System HUD — ShadowAzrael">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 194" width="100%" role="img" aria-label="GNT-0000/ELS — ELS Qan[T] Quantum Link HUD">
   <defs>
     <linearGradient id="els-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#03080e" />
-      <stop offset="50%" stop-color="#071824" />
-      <stop offset="100%" stop-color="#0a222b" />
+      <stop offset="0%" stop-color="#070a16" />
+      <stop offset="52%" stop-color="#0f1733" />
+      <stop offset="100%" stop-color="#13233b" />
     </linearGradient>
-    <linearGradient id="silver-edge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#64748b" />
-      <stop offset="35%" stop-color="#e2e8f0" />
-      <stop offset="70%" stop-color="#34d399" />
-      <stop offset="100%" stop-color="#0f766e" />
+    <linearGradient id="binder-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6bc0" />
+      <stop offset="32%" stop-color="#c26a74" />
+      <stop offset="68%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#e2e8f0" />
     </linearGradient>
-    <linearGradient id="gn-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399" />
-      <stop offset="45%" stop-color="#2dd4bf" />
-      <stop offset="80%" stop-color="#e2e8f0" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05" />
+    <linearGradient id="binder-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c5b9e" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#b55d65" stop-opacity="0.8" />
+      <stop offset="80%" stop-color="#38d9c9" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="gn-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6bc0" />
+      <stop offset="28%" stop-color="#c26a74" />
+      <stop offset="62%" stop-color="#14b8a6" />
+      <stop offset="88%" stop-color="#5eead4" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.08" />
     </linearGradient>
     <linearGradient id="quantum-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
-      <stop offset="50%" stop-color="#34d399" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0" />
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#5c6bc0" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="gn-core-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a7f3d0" />
-      <stop offset="45%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#042f2e" stop-opacity="0" />
+    <radialGradient id="gn-lens" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#ccfbf1" />
+      <stop offset="42%" stop-color="#14b8a6" />
+      <stop offset="82%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#042f2e" />
     </radialGradient>
-    <radialGradient id="ambient-gn" cx="86%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#03080e" stop-opacity="0" />
+    <radialGradient id="ambient-indigo" cx="85%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.2" />
+      <stop offset="55%" stop-color="#5c6bc0" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070a16" stop-opacity="0" />
     </radialGradient>
-    <filter id="emerald-glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur" />
+    <filter id="teal-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.6" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -43,96 +52,98 @@
   <style>
     .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif; }
-    .blink { animation: blink 1.8s ease-in-out infinite; }
-    .sweep { animation: sweepMove 5.8s linear infinite; }
-    .ring-cw { transform-origin: 782px 96px; animation: spinCW 24s linear infinite; }
-    .ring-ccw { transform-origin: 782px 96px; animation: spinCCW 15s linear infinite; }
-    .core-breathe { animation: breathe 3s ease-in-out infinite; }
-    .mote-1 { animation: floatMote 4.2s ease-in-out infinite; }
-    .mote-2 { animation: floatMote 5.5s ease-in-out infinite reverse; }
+    .blink { animation: blink 1.9s ease-in-out infinite; }
+    .sweep { animation: sweepMove 6s linear infinite; }
+    .ring-cw { transform-origin: 780px 97px; animation: spinCW 24s linear infinite; }
+    .ring-ccw { transform-origin: 780px 97px; animation: spinCCW 16s linear infinite; }
+    .breathe { animation: breathe 3s ease-in-out infinite; }
+    .mote-a { animation: floatMote 4.2s ease-in-out infinite; }
+    .mote-b { animation: floatMote 5.4s ease-in-out infinite reverse; }
     @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
     @keyframes sweepMove { 0% { transform: translateX(-180px); } 100% { transform: translateX(960px); } }
     @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes breathe { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+    @keyframes spinCCW { from { transform: rotate(0deg); } to { transform: rotate(0deg); } }
+    @keyframes breathe { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
     @keyframes floatMote { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(-6px); opacity: 0.95; } }
   </style>
 
-  <!-- Sleek Organic-Angular Liquid-Silver Frame -->
-  <path d="M 24 4 L 876 4 L 896 24 L 896 168 L 876 188 L 24 188 L 4 168 L 4 24 Z" fill="url(#els-bg)" stroke="url(#silver-edge)" stroke-width="1.4" />
-  <path d="M 24 4 L 876 4 L 896 24 L 896 168 L 876 188 L 24 188 L 4 168 L 4 24 Z" fill="url(#ambient-gn)" />
+  <!-- Curved Organic-Sleek ELS Frame -->
+  <rect x="4" y="4" width="892" height="186" rx="18" fill="url(#els-bg)" stroke="url(#binder-edge)" stroke-width="1.4" />
+  <rect x="4" y="4" width="892" height="186" rx="18" fill="url(#ambient-indigo)" />
 
-  <!-- Subtle Curved ELS Organic Filaments -->
-  <path d="M 520 186 Q 640 132 760 170 T 892 126" fill="none" stroke="#2dd4bf" stroke-width="0.9" opacity="0.22" />
-  <path d="M 560 8 Q 680 56 790 22 T 892 66" fill="none" stroke="#cbd5e1" stroke-width="0.8" opacity="0.2" />
+  <!-- Organic Flowing ELS Curves -->
+  <path d="M 520 188 Q 645 130 770 168 T 892 120" fill="none" stroke="#2dd4bf" stroke-width="1" opacity="0.22" />
+  <path d="M 560 8 Q 685 60 792 22 T 892 68" fill="none" stroke="#818cf8" stroke-width="1" opacity="0.24" />
 
-  <!-- Quantum Scanning Wave -->
-  <rect class="sweep" x="0" y="6" width="150" height="180" fill="url(#quantum-sweep)" />
+  <!-- Quantum Scan Wave -->
+  <rect class="sweep" x="0" y="6" width="150" height="182" fill="url(#quantum-sweep)" />
 
-  <!-- Floating GN Particles -->
-  <circle cx="628" cy="42" r="1.8" fill="#6ee7b7" class="mote-1" />
-  <circle cx="672" cy="146" r="2.2" fill="#2dd4bf" class="mote-2" />
-  <circle cx="705" cy="64" r="1.5" fill="#e2e8f0" class="mote-1" />
-  <circle cx="852" cy="36" r="2" fill="#34d399" class="mote-2" />
-  <circle cx="860" cy="152" r="1.6" fill="#a7f3d0" class="mote-1" />
+  <!-- Drifting GN Stardust Particles -->
+  <circle cx="626" cy="40" r="1.8" fill="#5eead4" class="mote-a" />
+  <circle cx="668" cy="148" r="2.1" fill="#818cf8" class="mote-b" />
+  <circle cx="702" cy="66" r="1.6" fill="#f1f5f9" class="mote-a" />
+  <circle cx="852" cy="38" r="1.9" fill="#2dd4bf" class="mote-b" />
+  <circle cx="858" cy="154" r="1.7" fill="#c26a74" class="mote-a" />
 
-  <!-- Silver / Emerald Corner Accents -->
-  <path d="M 15 30 L 15 15 L 48 15" fill="none" stroke="#e2e8f0" stroke-width="2" />
-  <path d="M 885 30 L 885 15 L 852 15" fill="none" stroke="#34d399" stroke-width="2" />
-  <path d="M 15 162 L 15 177 L 48 177" fill="none" stroke="#34d399" stroke-width="2" />
-  <path d="M 885 162 L 885 177 L 852 177" fill="none" stroke="#e2e8f0" stroke-width="2" />
+  <!-- Pearl-White & Aqua Corner Arcs -->
+  <path d="M 16 32 Q 16 16 32 16 L 52 16" fill="none" stroke="#f1f5f9" stroke-width="2" />
+  <path d="M 884 32 Q 884 16 868 16 L 848 16" fill="none" stroke="#2dd4bf" stroke-width="2" />
+  <path d="M 16 162 Q 16 178 32 178 L 52 178" fill="none" stroke="#c26a74" stroke-width="2" />
+  <path d="M 884 162 Q 884 178 868 178 L 848 178" fill="none" stroke="#5c6bc0" stroke-width="2" />
 
-  <!-- Top Veda / Quantum Link Telemetry -->
-  <circle cx="34" cy="34" r="4.2" fill="#34d399" class="blink" filter="url(#emerald-glow)" />
-  <text x="48" y="38" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.4">GNT-0000/ELS // ELS QAN[T] · VEDA QUANTUM LINK: SYNCHRONIZED</text>
+  <!-- Top Telemetry -->
+  <circle cx="34" cy="35" r="4.2" fill="#2dd4bf" class="blink" filter="url(#teal-glow)" />
+  <text x="48" y="39" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.3">GNT-0000/ELS // ELS QAN[T] · VEDA QUANTUM LINK: SYNCHRONIZED</text>
 
-  <!-- Liquid-Silver to GN-Emerald Energy Bar -->
-  <rect x="30" y="49" width="636" height="2.2" fill="url(#gn-beam)" />
+  <!-- Authentic ELS-Q Four-Tone Accent Beam (Indigo -> Rose -> Teal -> Pearl) -->
+  <rect x="30" y="50" width="632" height="2.4" rx="1.2" fill="url(#gn-bar)" />
 
-  <!-- Pilot Callsign -->
-  <text x="30" y="96" class="mono" font-size="37" font-weight="800" fill="#f8fafc" letter-spacing="3" filter="url(#emerald-glow)">SHADOWAZRAEL</text>
-  <rect x="358" y="72" width="212" height="24" rx="12" fill="#062825" stroke="#34d399" stroke-width="1" />
-  <text x="373" y="88" class="mono" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1">AI AGENT · QUANTUM LAB</text>
+  <!-- Callsign -->
+  <text x="30" y="98" class="mono" font-size="37" font-weight="800" fill="#f8fafc" letter-spacing="3" filter="url(#teal-glow)">SHADOWAZRAEL</text>
+  <rect x="358" y="74" width="214" height="24" rx="12" fill="#131e42" stroke="#5c6bc0" stroke-width="1.1" />
+  <text x="373" y="90" class="mono" font-size="11.5" font-weight="700" fill="#5eead4" letter-spacing="1">AI AGENT · QUANTUM LAB</text>
 
-  <!-- Quantum System Acronym Line -->
-  <text x="30" y="122" class="mono" font-size="12" fill="#34d399" font-weight="700">QUANTUM SYSTEM //</text>
-  <text x="166" y="122" class="mono" font-size="12" fill="#cbd5e1">Dialogues to Come · Stateful Agent Orchestration &amp; Tool Link</text>
+  <!-- Subtitle -->
+  <text x="30" y="124" class="mono" font-size="12" fill="#2dd4bf" font-weight="700">QUANTUM SYSTEM //</text>
+  <text x="166" y="124" class="mono" font-size="12" fill="#e2e8f0">The Dialogues to Come · Stateful Agent Orchestration &amp; Tool Link</text>
+  <text x="30" y="146" class="sans" font-size="12.5" fill="#94a3b8">AI Agent 工程开发与研究 · LangGraph 状态编排 · MCP / Responses API · RAG 图谱记忆与沙箱护栏</text>
 
-  <!-- Bilingual Subtitle -->
-  <text x="30" y="144" class="sans" font-size="12.5" fill="#94a3b8">AI Agent 工程开发与研究 · LangGraph 状态编排 · MCP / Responses API · RAG 图谱记忆与沙箱护栏</text>
-
-  <!-- Bottom GN Subsystem Readouts -->
+  <!-- Subsystem Pills (Indigo, Teal, Pearl, Dusty Rose) -->
   <g class="mono" font-size="10.5">
-    <rect x="30" y="157" width="136" height="19" rx="9" fill="#072226" stroke="#115e59" />
-    <text x="41" y="170" fill="#6ee7b7">VEDA: LANGGRAPH</text>
+    <rect x="30" y="159" width="136" height="19" rx="9.5" fill="#121c3d" stroke="#4c5b9e" />
+    <text x="41" y="172" fill="#93c5fd">VEDA: LANGGRAPH</text>
 
-    <rect x="176" y="157" width="144" height="19" rx="9" fill="#072226" stroke="#115e59" />
-    <text x="187" y="170" fill="#5eead4">DRIVE: MCP / DIFY</text>
+    <rect x="176" y="159" width="144" height="19" rx="9.5" fill="#09272b" stroke="#14b8a6" />
+    <text x="187" y="172" fill="#5eead4">DRIVE: MCP / DIFY</text>
 
-    <rect x="330" y="157" width="146" height="19" rx="9" fill="#072226" stroke="#115e59" />
-    <text x="341" y="170" fill="#e2e8f0">MEM: RAG + NEO4J</text>
+    <rect x="330" y="159" width="146" height="19" rx="9.5" fill="#171f33" stroke="#94a3b8" />
+    <text x="341" y="172" fill="#f1f5f9">MEM: RAG + NEO4J</text>
 
-    <rect x="486" y="157" width="166" height="19" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-opacity="0.6" />
-    <text x="497" y="170" fill="#7dd3fc">SORTIE: PR #4435 / #368</text>
+    <rect x="486" y="159" width="166" height="19" rx="9.5" fill="#2b1720" stroke="#c26a74" />
+    <text x="497" y="172" fill="#fda4af">SORTIE: PR #4435 / #368</text>
   </g>
 
-  <!-- Right Side Twin-Drive GN Condenser & Quantum Burst Rings -->
+  <!-- Right Side Canonical ELS Qan[T] Tentacle Binders & Chest GN Lens Emblem -->
   <g>
-    <circle cx="782" cy="96" r="62" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3 6" opacity="0.45" class="ring-cw" />
-    <circle cx="782" cy="96" r="48" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="28 14 8 14" opacity="0.75" class="ring-ccw" />
-    <circle cx="782" cy="96" r="35" fill="none" stroke="#2dd4bf" stroke-width="1.4" stroke-dasharray="18 10" opacity="0.85" class="ring-cw" />
-    <!-- Sweeping Silver ELS Wing Accents -->
-    <path d="M 744 82 Q 724 62 710 48 Q 730 74 742 92 Z" fill="#cbd5e1" opacity="0.65" />
-    <path d="M 820 82 Q 840 62 854 48 Q 834 74 822 92 Z" fill="#cbd5e1" opacity="0.65" />
-    <!-- Glowing GN Condenser Orb -->
-    <circle cx="782" cy="96" r="24" fill="url(#gn-core-glow)" class="core-breathe" />
-    <circle cx="782" cy="96" r="14" fill="#052e2b" stroke="#6ee7b7" stroke-width="1.5" />
-    <!-- Silver ELS Qan[T] V-Fin & Forehead Crystal -->
-    <polygon points="782,88 762,79 769,90 782,96 795,90 802,79" fill="#e2e8f0" />
-    <polygon points="782,81 778,89 782,94 786,89" fill="#34d399" filter="url(#emerald-glow)" />
-    <!-- Emerald Twin Eyes -->
-    <polygon points="771,100 779,102 777,105 770,103" fill="#6ee7b7" filter="url(#emerald-glow)" />
-    <polygon points="793,100 785,102 787,105 794,103" fill="#6ee7b7" filter="url(#emerald-glow)" />
-    <text x="734" y="172" class="mono" font-size="9.5" fill="#5eead4" letter-spacing="1.4">GN PARTICLES MAX</text>
+    <circle cx="780" cy="97" r="62" fill="none" stroke="#2dd4bf" stroke-width="1" stroke-dasharray="4 6" opacity="0.45" class="ring-cw" />
+    <circle cx="780" cy="97" r="47" fill="none" stroke="#818cf8" stroke-width="1.3" stroke-dasharray="26 14 8 14" opacity="0.7" class="ring-ccw" />
+
+    <!-- Canonical Slender Translucent Petal/Tentacle Binders (Indigo -> Rose -> Aqua -> Pearl) -->
+    <path d="M 762 90 Q 730 56 706 34 Q 738 66 756 96 Z" fill="url(#binder-grad)" opacity="0.9" />
+    <path d="M 798 90 Q 830 56 854 34 Q 822 66 804 96 Z" fill="url(#binder-grad)" opacity="0.9" />
+    <path d="M 756 98 Q 718 88 696 82 Q 726 98 756 104 Z" fill="url(#binder-grad)" opacity="0.8" />
+    <path d="M 804 98 Q 842 88 864 82 Q 834 98 804 104 Z" fill="url(#binder-grad)" opacity="0.8" />
+    <path d="M 760 108 Q 732 132 714 152 Q 742 128 764 112 Z" fill="url(#binder-grad)" opacity="0.72" />
+    <path d="M 800 108 Q 828 132 846 152 Q 818 128 796 112 Z" fill="url(#binder-grad)" opacity="0.72" />
+
+    <!-- Indigo Curved Shoulder Cowl Accent -->
+    <path d="M 748 92 Q 764 78 780 82 Q 796 78 812 92 Q 798 112 780 116 Q 762 112 748 92 Z" fill="#3f4c85" stroke="#cbd5e1" stroke-width="1" />
+    <!-- Central Emerald-Teal Spherical GN Condenser Lens -->
+    <circle cx="780" cy="97" r="17" fill="url(#gn-lens)" stroke="#e2e8f0" stroke-width="1.4" class="breathe" filter="url(#teal-glow)" />
+    <!-- Subtle Specular Highlight on Lens -->
+    <ellipse cx="775" cy="91" rx="5" ry="3" fill="#ffffff" opacity="0.55" transform="rotate(-25 775 91)" />
+    <!-- Small Dusty Rose Waist Accent Below -->
+    <polygon points="772,115 788,115 784,123 776,123" fill="#b55d65" opacity="0.9" />
+    <text x="735" y="174" class="mono" font-size="9.5" fill="#5eead4" letter-spacing="1.4">GNT-0000 / ELS</text>
   </g>
 </svg>

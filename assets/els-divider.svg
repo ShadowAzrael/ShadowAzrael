@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 26" width="100%" role="presentation">
   <defs>
     <linearGradient id="els-beam-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
-      <stop offset="65%" stop-color="#cbd5e1" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0.95" />
+      <stop offset="0%" stop-color="#5c6bc0" stop-opacity="0" />
+      <stop offset="50%" stop-color="#c26a74" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.95" />
     </linearGradient>
     <linearGradient id="els-beam-r" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.95" />
-      <stop offset="35%" stop-color="#cbd5e1" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#c26a74" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#5c6bc0" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="gn-orb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ecfdf5" />
-      <stop offset="45%" stop-color="#34d399" />
-      <stop offset="100%" stop-color="#065f46" />
+    <radialGradient id="gn-orb" cx="42%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#ccfbf1" />
+      <stop offset="48%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0f766e" />
     </radialGradient>
   </defs>
   <style>
     .glow { animation: gnPulse 2.6s ease-in-out infinite; }
-    @keyframes gnPulse { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    @keyframes gnPulse { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
   </style>
-  <line x1="20" y1="13" x2="416" y2="13" stroke="url(#els-beam-l)" stroke-width="1.4" />
-  <line x1="484" y1="13" x2="880" y2="13" stroke="url(#els-beam-r)" stroke-width="1.4" />
-  <path d="M 418 13 Q 434 5 450 5 Q 466 5 482 13 Q 466 21 450 21 Q 434 21 418 13 Z" fill="#04151c" stroke="#cbd5e1" stroke-width="1.1" />
-  <circle class="glow" cx="450" cy="13" r="6" fill="url(#gn-orb)" />
-  <circle cx="430" cy="13" r="1.8" fill="#5eead4" />
-  <circle cx="470" cy="13" r="1.8" fill="#5eead4" />
+  <line x1="20" y1="13" x2="416" y2="13" stroke="url(#els-beam-l)" stroke-width="1.5" />
+  <line x1="484" y1="13" x2="880" y2="13" stroke="url(#els-beam-r)" stroke-width="1.5" />
+  <path d="M 418 13 Q 434 5 450 5 Q 466 5 482 13 Q 466 21 450 21 Q 434 21 418 13 Z" fill="#0f1733" stroke="#e2e8f0" stroke-width="1.1" />
+  <circle class="glow" cx="450" cy="13" r="6.2" fill="url(#gn-orb)" />
+  <circle cx="430" cy="13" r="2" fill="#5c6bc0" />
+  <circle cx="470" cy="13" r="2" fill="#5c6bc0" />
 </svg>
