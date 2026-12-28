@@ -16,42 +16,29 @@
 <br />
 <img src="./assets/els-divider.svg" width="100%" alt="" />
 
-## 🌌 Veda Link & Unit Spec / 机体配置与量子档案
+## 🌌 机体配置与量子档案 · Veda Link & Unit Spec
 
-```yaml
-mobile_suit:
-  unit: "GNT-0000/ELS · ELS Qan[T]"
-  pilot: "ShadowAzrael"
-  network: "Veda Quantum Link // AI Agent Engineering"
-  directive: "The Dialogues to Come · 可控智能体与标准化工具协同"
-  subsystems:
-    - "Quantum Graph    : LangGraph 状态机编排、检查点持久化、人工审批中断 (HITL) 与断点恢复"
-    - "GN Drive Bus     : OpenAI Responses API 工具集成、Dify 官方插件扩展与 FastMCP 协议实现"
-    - "Veda Memory      : 向量检索 + Neo4j 知识图谱融合、RAG 评测基准与会话记忆召回优化"
-    - "GN Field & Box   : 提示注入防护、确定性风控规则校验、链路审计与 Wasmtime 沙箱隔离"
-  status: "SYNCHRONIZED // 持续构建与开源贡献中"
-```
+> **机体编号**：`GNT-0000/ELS · ELS Qan[T]` ｜ **驾驶员**：`ShadowAzrael` ｜ **主攻方向**：**AI Agent 工程开发与研究**
+>
+> **核心理念**：*The Dialogues to Come* —— 构建可控、可恢复、可审计的智能体工作流与标准化工具协同链路。
 
-<details>
-  <summary><b>💠 展开查看量子控制链路示意图 / Expand Quantum Agent Schematic</b></summary>
-  <br />
+| 核心模块 | 实践方向与工程重点 |
+| :--- | :--- |
+| **状态编排 · Quantum Graph** | 基于 **LangGraph** 实现状态机编排、数据库检查点持久化、`interrupt` / 人工介入审批（HITL）与故障断点恢复。 |
+| **工具协议 · GN Drive Bus** | 实践 **OpenAI Responses API** 工具集成、**Dify** 官方插件扩展与 **FastMCP** 标准化服务端协议接入。 |
+| **检索记忆 · Veda Memory** | 结合向量检索与 **Neo4j** 知识图谱构建混合 RAG，编写召回评测基准并优化 Agent 会话记忆机制。 |
+| **安全沙箱 · GN Field & Box** | 落实输入规范化、提示注入拦截、确定性风控校验、全链路 `trace_id` 审计与 **Wasmtime** 隔离沙箱执行。 |
 
-```mermaid
-flowchart LR
-    A["🛡️ GN Field Guardrails<br/>输入规范化与提示注入拦截"] --> B["🌌 Veda / LangGraph Core<br/>状态机编排与意图路由"]
-    B --> C{"💠 Quantum Burst / HITL<br/>风控判定与人工审批中断"}
-    C -->|Tool & Memory Bits| D["🔧 MCP / Dify / RAG<br/>工具协议与图谱向量检索"]
-    C -->|Checkpoint Resume| E["⚙️ Deterministic Exec<br/>状态恢复与 Wasmtime 沙箱"]
-    D --> E
-    E --> F["📡 Telemetry & Eval<br/>全链路审计与评测闭环"]
-```
+### 💠 量子控制链路示意图 · Quantum Agent Pipeline
 
-</details>
+<div align="center">
+  <img src="./assets/els-architecture.svg" width="100%" alt="ELS-Q Quantum Agent 工程执行与风控闭环架构图" />
+</div>
 
 <br />
 <img src="./assets/els-divider.svg" width="100%" alt="" />
 
-## 💠 Open Source Sorties / 开源出击记录
+## 💠 开源出击记录 · Open Source Sorties
 
 | 目标仓库 / Target | 任务编号 / PR | 状态 / Status | 战果摘要 / Debrief |
 | :--- | :---: | :---: | :--- |
@@ -61,7 +48,7 @@ flowchart LR
 <br />
 <img src="./assets/els-divider.svg" width="100%" alt="" />
 
-## ⚙️ GN Armaments & Tech Arsenal / 量子武装与技术栈
+## ⚙️ 量子武装与技术栈 · GN Armaments & Tech Arsenal
 
 ### Core Agent Systems / 核心 Agent 武装
 
@@ -86,7 +73,7 @@ flowchart LR
 <br />
 <img src="./assets/els-divider.svg" width="100%" alt="" />
 
-## 📈 GN Particle Telemetry / 量子活跃度遥测
+## 📈 量子活跃度遥测 · GN Particle Telemetry
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShadowAzrael&bg_color=070a16&color=e2e8f0&line=2dd4bf&point=c26a74&area=true&area_color=5c6bc0&hide_border=true" width="100%" alt="ShadowAzrael ELS Qan[T] GN Telemetry Activity Graph" />
