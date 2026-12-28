@@ -1,30 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 26" width="100%" role="presentation">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 46" width="100%" role="presentation">
   <defs>
-    <linearGradient id="div-l" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Primary 4-Tone Canonical ELS Beam Gradients -->
+    <linearGradient id="ed-beam-l" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#5c6bc0" stop-opacity="0" />
-      <stop offset="52%" stop-color="#c26a74" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#5c6bc0" stop-opacity="0.55" />
+      <stop offset="68%" stop-color="#c26a74" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.98" />
     </linearGradient>
-    <linearGradient id="div-r" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.95" />
-      <stop offset="48%" stop-color="#c26a74" stop-opacity="0.72" />
+    <linearGradient id="ed-beam-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.98" />
+      <stop offset="32%" stop-color="#c26a74" stop-opacity="0.82" />
+      <stop offset="70%" stop-color="#5c6bc0" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#5c6bc0" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="div-orb" cx="42%" cy="38%" r="58%">
-      <stop offset="0%" stop-color="#ecfdf5" />
-      <stop offset="46%" stop-color="#2dd4bf" />
-      <stop offset="100%" stop-color="#0f766e" />
+
+    <!-- Translucent ELS Binder Gradients (Indigo -> Rose -> Aqua -> Pearl Tip) -->
+    <linearGradient id="ed-wing-l" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#4c5b9e" stop-opacity="0.95" />
+      <stop offset="42%" stop-color="#b55d65" stop-opacity="0.82" />
+      <stop offset="78%" stop-color="#2dd4bf" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="ed-wing-r" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#4c5b9e" stop-opacity="0.95" />
+      <stop offset="42%" stop-color="#b55d65" stop-opacity="0.82" />
+      <stop offset="78%" stop-color="#2dd4bf" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.95" />
+    </linearGradient>
+
+    <!-- Quantum Brainwave Ribbon Gradient -->
+    <linearGradient id="ed-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6bc0" stop-opacity="0" />
+      <stop offset="22%" stop-color="#2dd4bf" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#5eead4" stop-opacity="0.7" />
+      <stop offset="78%" stop-color="#2dd4bf" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#5c6bc0" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- GN Condenser Core Lens & Aura -->
+    <radialGradient id="ed-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#5c6bc0" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
     </radialGradient>
+    <radialGradient id="ed-lens" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#ecfdf5" />
+      <stop offset="38%" stop-color="#2dd4bf" />
+      <stop offset="78%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </radialGradient>
+
+    <filter id="ed-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
+
   <style>
-    .glow { animation: gnPulse 2.8s ease-in-out infinite; }
-    @keyframes gnPulse { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .glow { animation: none; } }
+    .ed-wave-a { stroke-dasharray: 10 9; animation: edFlowR 5.4s linear infinite; }
+    .ed-wave-b { stroke-dasharray: 8 11; animation: edFlowL 6.6s linear infinite; }
+    .ed-burst-1 { transform-origin: 460px 23px; animation: edBurst 4.8s ease-out infinite; }
+    .ed-burst-2 { transform-origin: 460px 23px; animation: edBurst 4.8s ease-out 2.4s infinite; }
+    .ed-core { animation: edPulse 3s ease-in-out infinite; }
+    .ed-mote-a { animation: edBlink 3.6s ease-in-out infinite; }
+    .ed-mote-b { animation: edBlink 4.6s ease-in-out 1.4s infinite; }
+    .ed-spark-l { animation: edTravelL 3.8s ease-out infinite; }
+    .ed-spark-r { animation: edTravelR 3.8s ease-out infinite; }
+
+    @keyframes edFlowR { from { stroke-dashoffset: 38; } to { stroke-dashoffset: 0; } }
+    @keyframes edFlowL { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 38; } }
+    @keyframes edBurst {
+      0% { transform: scale(0.42); opacity: 0.78; }
+      100% { transform: scale(1.68); opacity: 0; }
+    }
+    @keyframes edPulse { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+    @keyframes edBlink { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes edTravelL {
+      0% { transform: translateX(0px); opacity: 0.95; }
+      75% { opacity: 0.45; }
+      100% { transform: translateX(-320px); opacity: 0; }
+    }
+    @keyframes edTravelR {
+      0% { transform: translateX(0px); opacity: 0.95; }
+      75% { opacity: 0.45; }
+      100% { transform: translateX(320px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ed-wave-a, .ed-wave-b, .ed-burst-1, .ed-burst-2,
+      .ed-core, .ed-mote-a, .ed-mote-b, .ed-spark-l, .ed-spark-r {
+        animation: none;
+      }
+    }
   </style>
-  <line x1="20" y1="13" x2="424" y2="13" stroke="url(#div-l)" stroke-width="1.5" />
-  <line x1="496" y1="13" x2="900" y2="13" stroke="url(#div-r)" stroke-width="1.5" />
-  <path d="M 426 13 Q 443 4 460 4 Q 477 4 494 13 Q 477 22 460 22 Q 443 22 426 13 Z" fill="#0d1530" stroke="#e2e8f0" stroke-width="1.1" />
-  <circle class="glow" cx="460" cy="13" r="6" fill="url(#div-orb)" />
-  <circle cx="439" cy="13" r="2" fill="#6373c9" />
-  <circle cx="481" cy="13" r="2" fill="#6373c9" />
+
+  <!-- Subtle Quantum Brainwave Interference Ribbons -->
+  <path class="ed-wave-a" d="M 48 23 Q 150 11 254 23 T 460 23 T 666 23 T 872 23" fill="none" stroke="url(#ed-wave)" stroke-width="1.05" />
+  <path class="ed-wave-b" d="M 68 23 Q 166 34 264 23 T 460 23 T 656 23 T 852 23" fill="none" stroke="#818cf8" stroke-width="0.9" opacity="0.32" />
+
+  <!-- Primary Horizontal Energy Beams -->
+  <line x1="20" y1="23" x2="386" y2="23" stroke="url(#ed-beam-l)" stroke-width="1.6" />
+  <line x1="534" y1="23" x2="900" y2="23" stroke="url(#ed-beam-r)" stroke-width="1.6" />
+
+  <!-- Subtle Hairline Framing Accents -->
+  <line x1="150" y1="18.5" x2="364" y2="18.5" stroke="#5c6bc0" stroke-width="0.6" opacity="0.38" />
+  <line x1="556" y1="18.5" x2="770" y2="18.5" stroke="#5c6bc0" stroke-width="0.6" opacity="0.38" />
+  <line x1="180" y1="27.5" x2="364" y2="27.5" stroke="#2dd4bf" stroke-width="0.6" opacity="0.32" />
+  <line x1="556" y1="27.5" x2="740" y2="27.5" stroke="#2dd4bf" stroke-width="0.6" opacity="0.32" />
+
+  <!-- Outward Traveling GN Particle Pulses -->
+  <rect class="ed-spark-l" x="392" y="21.5" width="24" height="3" rx="1.5" fill="#5eead4" filter="url(#ed-glow)" />
+  <rect class="ed-spark-r" x="504" y="21.5" width="24" height="3" rx="1.5" fill="#5eead4" filter="url(#ed-glow)" />
+
+  <!-- Ambient GN Stardust Motes -->
+  <circle cx="196" cy="14" r="1.6" fill="#2dd4bf" class="ed-mote-a" />
+  <circle cx="294" cy="33" r="1.8" fill="#818cf8" class="ed-mote-b" />
+  <circle cx="352" cy="13" r="1.5" fill="#c26a74" class="ed-mote-a" />
+  <circle cx="568" cy="33" r="1.5" fill="#c26a74" class="ed-mote-b" />
+  <circle cx="626" cy="13" r="1.8" fill="#818cf8" class="ed-mote-a" />
+  <circle cx="724" cy="32" r="1.6" fill="#2dd4bf" class="ed-mote-b" />
+
+  <!-- Center Quantum Aura & Expanding Burst Rings -->
+  <circle cx="460" cy="23" r="22" fill="url(#ed-aura)" />
+  <circle cx="460" cy="23" r="13" fill="none" stroke="#2dd4bf" stroke-width="1.2" class="ed-burst-1" />
+  <circle cx="460" cy="23" r="13" fill="none" stroke="#818cf8" stroke-width="1" class="ed-burst-2" />
+
+  <!-- Symmetrical ELS Qan[T] Translucent Petal/Tentacle Wing Pair -->
+  <path d="M 442 20 Q 412 10 380 8 Q 410 19 438 23 Z" fill="url(#ed-wing-l)" opacity="0.92" />
+  <path d="M 442 26 Q 416 35 390 38 Q 414 28 438 24 Z" fill="url(#ed-wing-l)" opacity="0.78" />
+  <path d="M 478 20 Q 508 10 540 8 Q 510 19 482 23 Z" fill="url(#ed-wing-r)" opacity="0.92" />
+  <path d="M 478 26 Q 504 35 530 38 Q 506 28 482 24 Z" fill="url(#ed-wing-r)" opacity="0.78" />
+
+  <!-- Indigo Organic Housing + Pearl Rim + Glowing Emerald GN Condenser Core -->
+  <path d="M 436 23 Q 448 11 460 11 Q 472 11 484 23 Q 472 35 460 35 Q 448 35 436 23 Z" fill="#172042" stroke="#cbd5e1" stroke-width="1.15" />
+  <circle cx="460" cy="23" r="7.5" fill="url(#ed-lens)" stroke="#ecfdf5" stroke-width="1.1" class="ed-core" filter="url(#ed-glow)" />
+  <ellipse cx="457.5" cy="20.2" rx="2.4" ry="1.3" fill="#ffffff" opacity="0.65" transform="rotate(-25 457.5 20.2)" />
+  <circle cx="443" cy="23" r="1.8" fill="#c26a74" />
+  <circle cx="477" cy="23" r="1.8" fill="#c26a74" />
 </svg>
