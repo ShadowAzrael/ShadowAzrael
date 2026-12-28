@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 78" width="100%" role="img" aria-label="ELS Qan[T] Quantum Burst Footer">
+  <defs>
+    <linearGradient id="els-foot-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#03080e" />
+      <stop offset="50%" stop-color="#082028" />
+      <stop offset="100%" stop-color="#03080e" />
+    </linearGradient>
+    <linearGradient id="els-foot-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.1" />
+      <stop offset="25%" stop-color="#cbd5e1" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#34d399" />
+      <stop offset="75%" stop-color="#cbd5e1" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+  </style>
+  <path d="M 18 6 L 882 6 L 896 20 L 896 58 L 882 72 L 18 72 L 4 58 L 4 20 Z" fill="url(#els-foot-bg)" stroke="#115e59" stroke-width="1.2" />
+  <rect x="28" y="15" width="844" height="1.8" fill="url(#els-foot-line)" />
+  <text x="450" y="42" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#e2e8f0" letter-spacing="2.2">GNT-0000/ELS // THE DIALOGUES TO COME — QUANTUM LINK READY</text>
+  <text x="450" y="60" text-anchor="middle" class="mono pulse" font-size="10.5" fill="#6ee7b7" letter-spacing="1.5">SHADOWAZRAEL · AI AGENT ENGINEERING · GN TWIN-DRIVE ONLINE</text>
+</svg>

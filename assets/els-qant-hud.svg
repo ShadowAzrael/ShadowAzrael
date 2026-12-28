@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 192" width="100%" role="img" aria-label="GNT-0000/ELS Quantum System HUD — ShadowAzrael">
+  <defs>
+    <linearGradient id="els-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03080e" />
+      <stop offset="50%" stop-color="#071824" />
+      <stop offset="100%" stop-color="#0a222b" />
+    </linearGradient>
+    <linearGradient id="silver-edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="35%" stop-color="#e2e8f0" />
+      <stop offset="70%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="gn-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="45%" stop-color="#2dd4bf" />
+      <stop offset="80%" stop-color="#e2e8f0" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05" />
+    </linearGradient>
+    <linearGradient id="quantum-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="gn-core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="45%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#042f2e" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="ambient-gn" cx="86%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#03080e" stop-opacity="0" />
+    </radialGradient>
+    <filter id="emerald-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif; }
+    .blink { animation: blink 1.8s ease-in-out infinite; }
+    .sweep { animation: sweepMove 5.8s linear infinite; }
+    .ring-cw { transform-origin: 782px 96px; animation: spinCW 24s linear infinite; }
+    .ring-ccw { transform-origin: 782px 96px; animation: spinCCW 15s linear infinite; }
+    .core-breathe { animation: breathe 3s ease-in-out infinite; }
+    .mote-1 { animation: floatMote 4.2s ease-in-out infinite; }
+    .mote-2 { animation: floatMote 5.5s ease-in-out infinite reverse; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes sweepMove { 0% { transform: translateX(-180px); } 100% { transform: translateX(960px); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes breathe { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+    @keyframes floatMote { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(-6px); opacity: 0.95; } }
+  </style>
+
+  <!-- Sleek Organic-Angular Liquid-Silver Frame -->
+  <path d="M 24 4 L 876 4 L 896 24 L 896 168 L 876 188 L 24 188 L 4 168 L 4 24 Z" fill="url(#els-bg)" stroke="url(#silver-edge)" stroke-width="1.4" />
+  <path d="M 24 4 L 876 4 L 896 24 L 896 168 L 876 188 L 24 188 L 4 168 L 4 24 Z" fill="url(#ambient-gn)" />
+
+  <!-- Subtle Curved ELS Organic Filaments -->
+  <path d="M 520 186 Q 640 132 760 170 T 892 126" fill="none" stroke="#2dd4bf" stroke-width="0.9" opacity="0.22" />
+  <path d="M 560 8 Q 680 56 790 22 T 892 66" fill="none" stroke="#cbd5e1" stroke-width="0.8" opacity="0.2" />
+
+  <!-- Quantum Scanning Wave -->
+  <rect class="sweep" x="0" y="6" width="150" height="180" fill="url(#quantum-sweep)" />
+
+  <!-- Floating GN Particles -->
+  <circle cx="628" cy="42" r="1.8" fill="#6ee7b7" class="mote-1" />
+  <circle cx="672" cy="146" r="2.2" fill="#2dd4bf" class="mote-2" />
+  <circle cx="705" cy="64" r="1.5" fill="#e2e8f0" class="mote-1" />
+  <circle cx="852" cy="36" r="2" fill="#34d399" class="mote-2" />
+  <circle cx="860" cy="152" r="1.6" fill="#a7f3d0" class="mote-1" />
+
+  <!-- Silver / Emerald Corner Accents -->
+  <path d="M 15 30 L 15 15 L 48 15" fill="none" stroke="#e2e8f0" stroke-width="2" />
+  <path d="M 885 30 L 885 15 L 852 15" fill="none" stroke="#34d399" stroke-width="2" />
+  <path d="M 15 162 L 15 177 L 48 177" fill="none" stroke="#34d399" stroke-width="2" />
+  <path d="M 885 162 L 885 177 L 852 177" fill="none" stroke="#e2e8f0" stroke-width="2" />
+
+  <!-- Top Veda / Quantum Link Telemetry -->
+  <circle cx="34" cy="34" r="4.2" fill="#34d399" class="blink" filter="url(#emerald-glow)" />
+  <text x="48" y="38" class="mono" font-size="11.5" fill="#94a3b8" letter-spacing="1.4">GNT-0000/ELS // ELS QAN[T] · VEDA QUANTUM LINK: SYNCHRONIZED</text>
+
+  <!-- Liquid-Silver to GN-Emerald Energy Bar -->
+  <rect x="30" y="49" width="636" height="2.2" fill="url(#gn-beam)" />
+
+  <!-- Pilot Callsign -->
+  <text x="30" y="96" class="mono" font-size="37" font-weight="800" fill="#f8fafc" letter-spacing="3" filter="url(#emerald-glow)">SHADOWAZRAEL</text>
+  <rect x="358" y="72" width="212" height="24" rx="12" fill="#062825" stroke="#34d399" stroke-width="1" />
+  <text x="373" y="88" class="mono" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1">AI AGENT · QUANTUM LAB</text>
+
+  <!-- Quantum System Acronym Line -->
+  <text x="30" y="122" class="mono" font-size="12" fill="#34d399" font-weight="700">QUANTUM SYSTEM //</text>
+  <text x="166" y="122" class="mono" font-size="12" fill="#cbd5e1">Dialogues to Come · Stateful Agent Orchestration &amp; Tool Link</text>
+
+  <!-- Bilingual Subtitle -->
+  <text x="30" y="144" class="sans" font-size="12.5" fill="#94a3b8">AI Agent 工程开发与研究 · LangGraph 状态编排 · MCP / Responses API · RAG 图谱记忆与沙箱护栏</text>
+
+  <!-- Bottom GN Subsystem Readouts -->
+  <g class="mono" font-size="10.5">
+    <rect x="30" y="157" width="136" height="19" rx="9" fill="#072226" stroke="#115e59" />
+    <text x="41" y="170" fill="#6ee7b7">VEDA: LANGGRAPH</text>
+
+    <rect x="176" y="157" width="144" height="19" rx="9" fill="#072226" stroke="#115e59" />
+    <text x="187" y="170" fill="#5eead4">DRIVE: MCP / DIFY</text>
+
+    <rect x="330" y="157" width="146" height="19" rx="9" fill="#072226" stroke="#115e59" />
+    <text x="341" y="170" fill="#e2e8f0">MEM: RAG + NEO4J</text>
+
+    <rect x="486" y="157" width="166" height="19" rx="9" fill="#0b1f2e" stroke="#38bdf8" stroke-opacity="0.6" />
+    <text x="497" y="170" fill="#7dd3fc">SORTIE: PR #4435 / #368</text>
+  </g>
+
+  <!-- Right Side Twin-Drive GN Condenser & Quantum Burst Rings -->
+  <g>
+    <circle cx="782" cy="96" r="62" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="3 6" opacity="0.45" class="ring-cw" />
+    <circle cx="782" cy="96" r="48" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="28 14 8 14" opacity="0.75" class="ring-ccw" />
+    <circle cx="782" cy="96" r="35" fill="none" stroke="#2dd4bf" stroke-width="1.4" stroke-dasharray="18 10" opacity="0.85" class="ring-cw" />
+    <!-- Sweeping Silver ELS Wing Accents -->
+    <path d="M 744 82 Q 724 62 710 48 Q 730 74 742 92 Z" fill="#cbd5e1" opacity="0.65" />
+    <path d="M 820 82 Q 840 62 854 48 Q 834 74 822 92 Z" fill="#cbd5e1" opacity="0.65" />
+    <!-- Glowing GN Condenser Orb -->
+    <circle cx="782" cy="96" r="24" fill="url(#gn-core-glow)" class="core-breathe" />
+    <circle cx="782" cy="96" r="14" fill="#052e2b" stroke="#6ee7b7" stroke-width="1.5" />
+    <!-- Silver ELS Qan[T] V-Fin & Forehead Crystal -->
+    <polygon points="782,88 762,79 769,90 782,96 795,90 802,79" fill="#e2e8f0" />
+    <polygon points="782,81 778,89 782,94 786,89" fill="#34d399" filter="url(#emerald-glow)" />
+    <!-- Emerald Twin Eyes -->
+    <polygon points="771,100 779,102 777,105 770,103" fill="#6ee7b7" filter="url(#emerald-glow)" />
+    <polygon points="793,100 785,102 787,105 794,103" fill="#6ee7b7" filter="url(#emerald-glow)" />
+    <text x="734" y="172" class="mono" font-size="9.5" fill="#5eead4" letter-spacing="1.4">GN PARTICLES MAX</text>
+  </g>
+</svg>
